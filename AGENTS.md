@@ -3,7 +3,7 @@
 Syncs the GoHighLevel "BAC Blog" into the private site repo (`bactrans-site`) as JSON posts under `src/content/blog/`, so they render as the site's blog pages. An hourly GitHub Action (`sync.yml`, minute :17) checks out the site repo, runs `scripts/sync-ghl-blog.mjs` and pushes. This repo is PUBLIC on purpose. Details: `README.md`.
 
 ## Check a change
-- `npm test` (offline, fetch stubbed, no token). CI (`ci.yml`) also runs `node --check scripts/sync-ghl-blog.mjs` on Node 20, 22 and 24.
+- `pnpm test` (offline, fetch stubbed, no token). CI (`ci.yml`) also runs `node --check scripts/sync-ghl-blog.mjs` on Node 22 and 24.
 - Preview: `node scripts/sync-ghl-blog.mjs --dry-run` with `GHL_PIT` in the environment and `BLOG_OUT_DIR` set to `src/content/blog` of a `bactrans-site` checkout. Without it, the script compares against an empty folder here and shows no replacement or prune. Never put a real token on a command line.
 
 ## Ship

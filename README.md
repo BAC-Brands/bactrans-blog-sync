@@ -55,8 +55,8 @@ Then it runs hourly automatically. Use **Actions → Sync GHL blog → Run workf
 ## Run locally
 
 ```bash
-npm install
-GHL_PIT=<token> BLOG_OUT_DIR="../bactrans-site/src/content/blog" npm run sync
+pnpm install
+GHL_PIT=<token> BLOG_OUT_DIR="../bactrans-site/src/content/blog" pnpm run sync
 # preview without writing:
 GHL_PIT=<token> node scripts/sync-ghl-blog.mjs --dry-run
 ```
@@ -64,12 +64,12 @@ GHL_PIT=<token> node scripts/sync-ghl-blog.mjs --dry-run
 ## Tests
 
 ```bash
-npm ci
-npm test   # offline: fetch is stubbed, no token or network needed
+pnpm install --frozen-lockfile
+pnpm test   # offline: fetch is stubbed, no token or network needed
 ```
 
 The suite runs the real script in a child process against a temp dir (see `test/helpers/`). CI
-(`.github/workflows/ci.yml`) runs it on every PR and push to `main` on Node 20/22/24.
+(`.github/workflows/ci.yml`) runs it on every PR and push to `main` on Node 22/24.
 Audit notes: [`docs/REPO_AUDIT_2026-12.md`](docs/REPO_AUDIT_2026-12.md).
 
 ## Env vars
