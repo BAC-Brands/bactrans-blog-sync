@@ -39,7 +39,7 @@ jobs:
       - name: Checkout the private site repo
         uses: actions/checkout@v4
         with:
-          repository: Freeze-Frame-Security/bactrans-site
+          repository: BAC-Brands/bactrans-site
           ssh-key: ${{ secrets.SITE_DEPLOY_KEY }}
           path: site
           ref: main
