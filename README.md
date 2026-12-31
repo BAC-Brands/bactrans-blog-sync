@@ -55,7 +55,7 @@ Then it runs hourly automatically. Use **Actions → Sync GHL blog → Run workf
 ## Run locally
 
 ```bash
-npm install
+pnpm install
 GHL_PIT=<token> BLOG_OUT_DIR="../bactrans-site/src/content/blog" npm run sync
 # preview without writing:
 GHL_PIT=<token> node scripts/sync-ghl-blog.mjs --dry-run
@@ -64,7 +64,7 @@ GHL_PIT=<token> node scripts/sync-ghl-blog.mjs --dry-run
 ## Tests
 
 ```bash
-npm ci
+pnpm install --frozen-lockfile
 npm test   # offline: fetch is stubbed, no token or network needed
 ```
 
