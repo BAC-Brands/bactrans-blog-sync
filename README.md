@@ -69,7 +69,7 @@ npm test   # offline: fetch is stubbed, no token or network needed
 ```
 
 The suite runs the real script in a child process against a temp dir (see `test/helpers/`). CI
-(`.github/workflows/ci.yml`) runs it on every PR and push to `main` on Node 20/22/24.
+(`.github/workflows/ci.yml`) runs it on every PR and push to `main` on Node 22/24.
 Audit notes: [`docs/REPO_AUDIT_2026-12.md`](docs/REPO_AUDIT_2026-12.md).
 
 ## Env vars
